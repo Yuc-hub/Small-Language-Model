@@ -1,6 +1,6 @@
-# Training a small Transformer on WikiText-2
+# Causal language model pretraining with SwiGLU and Muon
 
-**DASE7506 · MP1** — A causal language model trained from scratch. The final checkpoint scores **1.72883 bits per byte** on the WikiText-2 test split, down **17.72%** from the supplied GPT baseline.
+**DASE7506 · MP1** — How do architecture and optimizer choices affect next-token prediction? This project trains a causal Transformer from scratch on WikiText-2, using SwiGLU layers and separate Muon and AdamW parameter groups. Test loss fell from 2.10127 to 1.72883 bits per byte, a **17.72% reduction** relative to the baseline.
 
 ## Reproduce the results
 
